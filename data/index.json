@@ -1,6 +1,79 @@
 {
   "articles": [
     {
+      "date": "2026-12-10",
+      "title": "日刊AIエージェント 2026-12-10",
+      "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-10-daily-ai-agent/",
+      "tags": [
+        "Codex",
+        "Claude Code"
+      ],
+      "file": "2026-12-10-daily-ai-agent.md"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "日刊AIエージェント 2026-12-09",
+      "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-09-daily-ai-agent/",
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Enterprise"
+      ],
+      "file": "2026-12-09-daily-ai-agent.md"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "日刊AIエージェント 2026-12-08",
+      "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-08-daily-ai-agent/",
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "AI Agents"
+      ],
+      "file": "2026-12-08-daily-ai-agent.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "日刊AIエージェント 2026-12-07",
+      "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-07-daily-ai-agent/",
+      "tags": [
+        "Claude Code"
+      ],
+      "file": "2026-12-07-daily-ai-agent.md"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "日刊AIエージェント 2026-12-06",
+      "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-06-daily-ai-agent/",
+      "tags": [
+        "Claude Code",
+        "Devin",
+        "AI Agents"
+      ],
+      "file": "2026-12-06-daily-ai-agent.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "日刊AIエージェント 2026-12-05",
+      "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-05-daily-ai-agent/",
+      "tags": [
+        "Claude Code",
+        "AI Agents"
+      ],
+      "file": "2026-12-05-daily-ai-agent.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "日刊AIエージェント 2026-12-04",
+      "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-04-daily-ai-agent/",
+      "tags": [
+        "Claude Code",
+        "Devin",
+        "Codex"
+      ],
+      "file": "2026-12-04-daily-ai-agent.md"
+    },
+    {
       "date": "2026-07-21",
       "title": "日刊AIエージェント 2026-07-21",
       "url": "https://garyohosu.github.io/daily-ai-agent/2026-07-21-daily-ai-agent/",
@@ -1319,5 +1392,5 @@
       "file": "2026-03-12-daily-ai-agent.md"
     }
   ],
-  "updated_at": "2026-07-21T07:30:26.550932+09:00"
+  "updated_at": "2026-12-10T09:07:19.835159+09:00"
 }
