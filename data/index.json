@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "date": "2026-12-17",
+      "title": "日刊AIエージェント 2026-12-17",
+      "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-17-daily-ai-agent/",
+      "tags": [
+        "Claude Code"
+      ],
+      "file": "2026-12-17-daily-ai-agent.md"
+    },
+    {
       "date": "2026-12-16",
       "title": "日刊AIエージェント 2026-12-16",
       "url": "https://garyohosu.github.io/daily-ai-agent/2026-12-16-daily-ai-agent/",
@@ -1455,5 +1464,5 @@
       "file": "2026-03-12-daily-ai-agent.md"
     }
   ],
-  "updated_at": "2026-12-16T07:30:06.873904+09:00"
+  "updated_at": "2026-12-17T07:30:08.884553+09:00"
 }
